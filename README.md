@@ -20,15 +20,15 @@
   "scaleY": 1.0,
   "offsetRight": 0.0,
   "offsetUp": 0.0,
-  "normalOffset": 0.02,
+  "normalOffset": 0.028,
   "yawOffset": 0.0,
-  "orientation": "entity",
+  "orientation": "cardinal",
   "lineColor": "#B0000000",
   "lineThickness": 0.08
 }
 ```
 
-- `orientation`: `"entity"` — плоскость по повороту interaction-сущности; `"billboard"` — всегда лицом к игроку.
+- `orientation`: `"cardinal"` — плоскость по ближайшей стороне света к игроку (работает для холстов, повёрнутых на север/юг/запад/восток); `"billboard"` — всегда точно лицом к игроку; `"entity"` — по повороту interaction-сущности.
 - `lineColor` — цвет линий в формате `#AARRGGBB` или `#RRGGBB` (по умолчанию полупрозрачный чёрный).
 - `lineThickness` — толщина линий как доля размера одной клетки (0.08 = 8%).
 - `normalOffset` — сдвиг от плоскости холста к игроку (чтобы не мерцала глубина).

@@ -20,7 +20,7 @@
   "scaleY": 1.0,
   "offsetRight": 0.0,
   "offsetUp": 0.0,
-  "normalOffset": 0.028,
+  "normalOffset": 0.024,
   "yawOffset": 0.0,
   "orientation": "cardinal",
   "lineColor": "#B0000000",

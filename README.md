@@ -57,4 +57,4 @@ set JAVA_HOME=%APPDATA%\PrismLauncher\java\java-runtime-epsilon
 gradlew.bat build
 ```
 
-Готовый jar: `build/libs/canvas-overlay-1.2.5.jar`.
+Готовый jar: `build/libs/canvas-overlay-1.2.6.jar`.
